@@ -8,7 +8,8 @@
 
 ## Github GUI style
 
-* main branch in `protected` so we have safeguard for unintended changes
+* Our main branch was `protected` so we have safeguard for unintended changes. We now have to do git `branches` which one may assume as draft for a change wanted.
+  * https://i.imgur.com/mDHrl2A.png
 * Start editing some MD file, i.e. click any you want to touch and start a draft of changes for.
   * https://i.imgur.com/q8I6rK3.png
 * Create a branch for a pull request later on so your changes doesn't get committed to main branch as generally, you will be working on a 'draft'
