@@ -1,6 +1,6 @@
 Stolen from https://scripts.humair.pk/.
 
-Superseded by https://github.com/mhumair/cw/blob/master/myvars.sh
+Superseded by https://github.com/mhumair/cw/blob/master/myvars.sh.
 
 # Scripts
 
