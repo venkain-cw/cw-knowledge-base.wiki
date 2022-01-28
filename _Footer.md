@@ -1,2 +1,2 @@
-<img src="https://github.com/venkain-cw/cw-knowledge-base/blob/adef8966d8ba93ca2923f8743c3a9a7c27c0c6f2/media/Master%20Logo.png" height="20">
+<img src="https://github.com/venkain-cw/cw-knowledge-base/blob/adef8966d8ba93ca2923f8743c3a9a7c27c0c6f2/media/Master%20Logo.png" height="16">
 Slack channel: <a href="https://cloudways.slack.com/archives/C030D9FHTD3">#knowledge-sharing</a>
