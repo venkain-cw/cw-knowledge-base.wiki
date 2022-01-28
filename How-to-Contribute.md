@@ -8,7 +8,8 @@
 
 ## Github GUI style
 
-* Start editing some MD file
+* Start editing some MD file, i.e. click any you want to touch and start a draft of changes for.
+  * https://i.imgur.com/q8I6rK3.png
 * Create a branch for a pull request later on so your changes doesn't get committed to main branch as generally, you will be working on a 'draft'
   * https://i.imgur.com/EiQVV5c.png
 * When done with your draft and you now see the beauty from your changes (git diff), a request to be pulled will be done which generally gets some approval.
