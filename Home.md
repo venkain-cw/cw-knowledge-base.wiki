@@ -1,3 +1,4 @@
+![Cloudways logo](https://github.com/venkain-cw/cw-knowledge-base/blob/adef8966d8ba93ca2923f8743c3a9a7c27c0c6f2/media/Master%20Logo.png)
 # Rules of Engagement
 1. Use Discussions.
 1. There are no silly questions.
