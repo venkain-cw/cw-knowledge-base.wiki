@@ -6,7 +6,7 @@ kernel: [ 1130.668752]  [<ffffffffa5d89f11>] ? out_of_memory+0x111/0x470
 
 When the customer initiated the MySQL upgrade call, the daemon was already in exited state. In order to resolve this:
 
-1. Purge the MySQL package
+1. Purge all MySQL packages: `apt purge mariadb-*`
 1. Install MySQL again 
 1. After that restore the DBs.
 
