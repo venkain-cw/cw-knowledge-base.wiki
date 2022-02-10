@@ -4,5 +4,9 @@ mysqld[3199]: 2022-02-04 23:56:14 140479213750528 [Note] InnoDB: The InnoDB memo
 mysqld[3199]: 2022-02-04 23:56:14 140479213750528 [Note] InnoDB: GCC builtin __atomic_thread_fence() is used for memory barrier
 kernel: [ 1130.668752]  [<ffffffffa5d89f11>] ? out_of_memory+0x111/0x470
 
-When the customer initiated the MySQL upgrade call, the daemon was already in exited state. In order to resolve this, purge the MySQL package and install MySQL again 
-After that restore the DBs.
+When the customer initiated the MySQL upgrade call, the daemon was already in exited state. In order to resolve this:
+
+1. Purge the MySQL package
+1. Install MySQL again 
+1. After that restore the DBs.
+
